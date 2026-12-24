@@ -6,6 +6,7 @@ proxies:
     server-name: user-56423.makapeace.cc
     short-id: 0f7e26e9e1816699
   server: 91.235.234.154
+  tls: true
   type: vless
   udp: true
   uuid: c584c56d-75ad-4c08-abc4-4348a8884447
@@ -24,6 +25,7 @@ proxies:
     server-name: wavecove.net
     short-id: d9b3397494a1eece
   server: 48.103.126.9
+  tls: true
   type: vless
   udp: true
   uuid: 231feefb-a936-42f1-8d30-1fe424a7fb2c
@@ -34,6 +36,7 @@ proxies:
     server-name: www.nespresso.com
     short-id: 245653b9
   server: 156.9.34.27
+  tls: true
   type: vless
   udp: true
   uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
@@ -54,6 +57,7 @@ proxies:
     server-name: download.intel.com
     short-id: ''
   server: 157.22.19.7
+  tls: true
   type: vless
   udp: true
   uuid: 8c03e161-77bf-6025-7240-3cdc180017c3
@@ -64,6 +68,7 @@ proxies:
     server-name: 104.165.205.10
     short-id: 76a8cdb9262db20a
   server: 31.76.104.235
+  tls: true
   type: vless
   udp: true
   uuid: 9096a877-9676-4923-a4f9-e0e62bb3ccd2
@@ -86,6 +91,7 @@ proxies:
     server-name: maps.yandex.ru
     short-id: a1b2c3d4
   server: 45.84.226.93
+  tls: true
   type: vless
   udp: true
   uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
@@ -112,6 +118,7 @@ proxies:
     server-name: cloudflare.com
     short-id: d4b7e8c1a9f2b3e5
   server: 87.82.61.79
+  tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -122,6 +129,7 @@ proxies:
     server-name: gb01.importmsk.org
     short-id: ''
   server: 178.107.58.7
+  tls: true
   type: vless
   udp: true
   uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
@@ -138,6 +146,7 @@ proxies:
     server-name: gb01.importmsk.org
     short-id: ''
   server: 178.107.58.14
+  tls: true
   type: vless
   udp: true
   uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
@@ -154,6 +163,7 @@ proxies:
     server-name: pl01.importmsk.org
     short-id: ''
   server: 80.47.13.96
+  tls: true
   type: vless
   udp: true
   uuid: 16cabb49-682e-47da-b569-480be47dcb82
@@ -164,6 +174,7 @@ proxies:
     server-name: ee1774.maxleshax.icu
     short-id: e033df8cbb573cc3
   server: 64.188.82.144
+  tls: true
   type: vless
   udp: true
   uuid: 2b0dc17b-3558-433e-98b3-2782ef5bffec
@@ -174,6 +185,7 @@ proxies:
     server-name: rs01.importmsk.org
     short-id: ''
   server: 150.40.126.63
+  tls: true
   type: vless
   udp: true
   uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
@@ -190,6 +202,7 @@ proxies:
     server-name: at01.importmsk.org
     short-id: ''
   server: 67.159.17.231
+  tls: true
   type: vless
   udp: true
   uuid: 16cabb49-682e-47da-b569-480be47dcb82
@@ -200,6 +213,7 @@ proxies:
     server-name: volgaprint.org
     short-id: de2cda342b878329
   server: volgaprint.org
+  tls: true
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
@@ -210,6 +224,7 @@ proxies:
     server-name: ee.edge.jettunnel.cc
     short-id: 809632663635bb2c
   server: ee.edge.jettunnel.cc
+  tls: true
   type: vless
   udp: true
   uuid: 5fef2cf9-85b0-44fb-a8bb-511700b18b04
@@ -228,6 +243,7 @@ proxies:
     server-name: ru-237-g0n1.tunel-to-russia.site
     short-id: f9933128816032b6
   server: 185.126.66.161
+  tls: true
   type: vless
   udp: true
   uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
@@ -238,6 +254,7 @@ proxies:
     server-name: pl2.wlvpn.store
     short-id: ''
   server: 130.78.31.143
+  tls: true
   type: vless
   udp: true
   uuid: 61e35d06-e0a2-4088-bc62-cd0433cc3ff1
@@ -248,6 +265,7 @@ proxies:
     server-name: 1e2008t.lt2.hopnode.icu
     short-id: 3a0b3002ea05630c
   server: 1e2008t.lt2.hopnode.icu
+  tls: true
   type: vless
   udp: true
   uuid: 9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0
@@ -258,6 +276,7 @@ proxies:
     server-name: a474c7x.de26.hopnode.icu
     short-id: bfc86934845e30a6
   server: a474c7x.de26.hopnode.icu
+  tls: true
   type: vless
   udp: true
   uuid: 9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0
@@ -270,6 +289,7 @@ proxies:
     server-name: al-cdn.xhttp.dev
     short-id: 4640a2f00a8b7e07
   server: 194.87.198.62
+  tls: true
   type: vless
   udp: true
   uuid: 5e4ed168-fa1e-4751-9cdc-e32218ac627e
@@ -286,6 +306,7 @@ proxies:
     server-name: us1.waspguard.ru
     short-id: ae15116a1fb99374
   server: 66.179.95.26
+  tls: true
   type: vless
   udp: true
   uuid: 525253ff-1c7d-4303-a11a-5de41ad00ae1
@@ -300,6 +321,7 @@ proxies:
     server-name: e5bbd0t.msk7.quillpoint.pics
     short-id: 0f82658061a2bf47
   server: e5bbd0t.msk7.quillpoint.pics
+  tls: true
   type: vless
   udp: true
   uuid: 9f55bff9-a22f-47b3-b278-2c1b68491237
@@ -316,6 +338,7 @@ proxies:
     server-name: fast-media-load.net
     short-id: 9b30a3b13ae4b691
   server: 79.143.29.118
+  tls: true
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
@@ -374,6 +397,7 @@ proxies:
     server-name: vanderberg-bikes.com
     short-id: 8fe1383ab7297304
   server: vanderberg-bikes.com
+  tls: true
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
@@ -398,6 +422,7 @@ proxies:
     server-name: tradingview.com
     short-id: c44bcdb731f12c41
   server: ru-kz.x8lab.org
+  tls: true
   type: vless
   udp: true
   uuid: f3dbae6a-9128-45e7-8769-3357de5b99bc
@@ -422,6 +447,7 @@ proxies:
     server-name: clipbox-cloudy.net
     short-id: 6ec5f569609789f8
   server: 92.246.138.7
+  tls: true
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
@@ -438,6 +464,7 @@ proxies:
     server-name: page.syoknew.vip
     short-id: 90e667e9
   server: 23.237.47.190
+  tls: true
   type: vless
   udp: true
   uuid: 518235b3-9112-4d29-b047-0a2371fa2c6c
@@ -454,6 +481,7 @@ proxies:
     server-name: cloudflare.com
     short-id: d4b7e8c1a9f2b3e5
   server: 178.93.231.7
+  tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -474,6 +502,7 @@ proxies:
     server-name: jp-cdn.xhttp.dev
     short-id: 4640a2f00a8b7e07
   server: 167.17.179.195
+  tls: true
   type: vless
   udp: true
   uuid: 5e4ed168-fa1e-4751-9cdc-e32218ac627e
@@ -490,6 +519,7 @@ proxies:
     server-name: cloudflare.com
     short-id: d4b7e8c1a9f2b3e5
   server: 151.242.20.16
+  tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -500,6 +530,7 @@ proxies:
     server-name: lake-o8710.mapleroute.top
     short-id: 95ce8cf3
   server: 135.126.119.92
+  tls: true
   type: vless
   udp: true
   uuid: ea816165-8742-4a4c-93ff-ee41460d05eb
@@ -512,6 +543,7 @@ proxies:
     server-name: panel.myvpnchick1.fun
     short-id: eeb40647a98825eb
   server: 177.3.220.47
+  tls: true
   type: vless
   udp: true
   uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
@@ -522,6 +554,7 @@ proxies:
     server-name: sg01.importmsk.org
     short-id: 0a5e85f2b078666b
   server: 50.7.21.192
+  tls: true
   type: vless
   udp: true
   uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
@@ -540,6 +573,7 @@ proxies:
     server-name: base.reservps.live
     short-id: a7df9e0cde3e1d79
   server: 178.160.229.121
+  tls: true
   type: vless
   udp: true
   uuid: 14a642ce-b40e-4a35-aea9-55769af2b43a
@@ -556,6 +590,7 @@ proxies:
     server-name: sadovaya193.net
     short-id: 98b2b59f5b0f4ccc
   server: 193.233.246.56
+  tls: true
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
@@ -582,6 +617,7 @@ proxies:
     server-name: ru06.importekb.ru
     short-id: ''
   server: 194.226.1.242
+  tls: true
   type: vless
   udp: true
   uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
