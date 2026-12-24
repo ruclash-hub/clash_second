@@ -55,7 +55,6 @@ proxies:
   reality-opts:
     public-key: tl7xSwczBM--oN16cxdLnAD8GMf8tA0f-FXE9ilCCjA
     server-name: download.intel.com
-    short-id: ''
   server: 157.22.19.7
   tls: true
   type: vless
@@ -127,7 +126,6 @@ proxies:
   reality-opts:
     public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
     server-name: gb01.importmsk.org
-    short-id: ''
   server: 178.107.58.7
   tls: true
   type: vless
@@ -144,7 +142,6 @@ proxies:
   reality-opts:
     public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
     server-name: gb01.importmsk.org
-    short-id: ''
   server: 178.107.58.14
   tls: true
   type: vless
@@ -161,7 +158,6 @@ proxies:
   reality-opts:
     public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
     server-name: pl01.importmsk.org
-    short-id: ''
   server: 80.47.13.96
   tls: true
   type: vless
@@ -183,7 +179,6 @@ proxies:
   reality-opts:
     public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
     server-name: rs01.importmsk.org
-    short-id: ''
   server: 150.40.126.63
   tls: true
   type: vless
@@ -200,7 +195,6 @@ proxies:
   reality-opts:
     public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
     server-name: at01.importmsk.org
-    short-id: ''
   server: 67.159.17.231
   tls: true
   type: vless
@@ -252,7 +246,6 @@ proxies:
   reality-opts:
     public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
     server-name: pl2.wlvpn.store
-    short-id: ''
   server: 130.78.31.143
   tls: true
   type: vless
@@ -623,7 +616,6 @@ proxies:
   reality-opts:
     public-key: xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg
     server-name: ru06.importekb.ru
-    short-id: ''
   server: 194.226.1.242
   tls: true
   type: vless
@@ -638,6 +630,21 @@ proxies:
   type: hysteria2
   udp: true
 proxy-groups:
+- interval: 300
+  name: RU-ENTRY
+  proxies:
+  - 'RU-🇫🇮 Финляндия #2 | 137ms | 86.9 Mbps'
+  - 'RU-🇳🇱 Нидерланды #3 | 177ms | 2.5 Mbps'
+  - 'RU-🇷🇺 Россия #1 | 180ms | 6.2 Mbps'
+  - 'RU-🇺🇸 США #3 | 221ms | 8.4 Mbps'
+  - 'RU-🇬🇧 Великобритания #4 | 384ms | 16.0 Mbps'
+  - 'RU-🇺🇸 США #20 | 403ms | 2.4 Mbps'
+  - RU-.𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+  - RU-🇺🇸 United States | [*CIDR]
+  - RU-🇧🇬 Bulgaria [*CIDR]
+  tolerance: 50
+  type: url-test
+  url: https://www.gstatic.com/generate_204
 - name: PROXY
   proxies:
   - '🇪🇪 Эстония #1 | 112ms | 51.2 Mbps'
