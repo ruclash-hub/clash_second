@@ -486,9 +486,13 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - name: '🇰🇷 Корея #1 | 275ms | 25.2 Mbps'
+  password: ''
   port: 443
   server: 193.122.106.29
-  type: hy2
+  skip-cert-verify: true
+  sn: hy2-kr.whuiy.xyz
+  type: hysteria2
+  udp: true
 - cipher: aes-256-gcm
   name: '🇩🇪 Германия #8 | 276ms | 62.7 Mbps'
   password: MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cE9BekVrNFVSaUhvY1k3ZGhKT3lzWWU1RS95SDkzNnEzMllUWm1kSmlNdz0
@@ -580,9 +584,13 @@ proxies:
   ws-opts:
     path: /api/v1/tiles
 - name: '🇯🇵 Япония #2 | 348ms | 4.0 Mbps'
+  password: ''
   port: 8443
   server: 129.225.181.46
-  type: hy2
+  skip-cert-verify: true
+  sn: bing.com%252525252cjp
+  type: hysteria2
+  udp: true
 - name: 'RU-🇬🇧 Великобритания #4 | 384ms | 16.0 Mbps'
   port: 443
   reality-opts:
