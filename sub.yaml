@@ -1,5 +1,23 @@
+dns:
+  enable: true
+  enhanced-mode: fake-ip
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - localhost.ptlogin.ru
+  - '*.msftconnecttest.com'
+  - '*.msftncsi.com'
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+  - 8.8.8.8
+  - 1.1.1.1
+  proxy-server-nameserver:
+  - 8.8.8.8
 proxies:
-- name: '🇪🇪 Эстония #1 | 112ms | 51.2 Mbps'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: rise-grpc
+  name: '🇪🇪 Эстония #1 | 112ms | 51.2 Mbps'
   port: 8443
   reality-opts:
     public-key: CLkKBsA-dXOyUSKRYeY0hfra62EfbWd_M8VEESew1V8
@@ -10,7 +28,12 @@ proxies:
   type: vless
   udp: true
   uuid: c584c56d-75ad-4c08-abc4-4348a8884447
-- name: '🇳🇱 Нидерланды #1 | 119ms | 47.7 Mbps'
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 3e99d50d5740985d
+  name: '🇳🇱 Нидерланды #1 | 119ms | 47.7 Mbps'
   port: 443
   server: 66.90.100.116
   servername: portal.noordeno.space
@@ -18,7 +41,9 @@ proxies:
   type: vless
   udp: true
   uuid: abca9fbd-7a55-40b6-a9d9-c9b0d1eca27d
-- name: '🇫🇮 Финляндия #1 | 127ms | 61.7 Mbps'
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
+  name: '🇫🇮 Финляндия #1 | 127ms | 61.7 Mbps'
   port: 443
   reality-opts:
     public-key: -mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8
@@ -29,7 +54,8 @@ proxies:
   type: vless
   udp: true
   uuid: 231feefb-a936-42f1-8d30-1fe424a7fb2c
-- name: '🇳🇱 Нидерланды #2 | 127ms | 55.1 Mbps'
+- client-fingerprint: firefox
+  name: '🇳🇱 Нидерланды #2 | 127ms | 55.1 Mbps'
   port: 7443
   reality-opts:
     public-key: 8lVMcx9pDO-yvO1Qb0wEXCqecntCUzrWuD-O8NNp1jY
@@ -40,7 +66,10 @@ proxies:
   type: vless
   udp: true
   uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
-- name: '🇩🇪 Германия #1 | 128ms | 60.1 Mbps'
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 Германия #1 | 128ms | 60.1 Mbps'
   port: 443
   server: 138.124.36.151
   servername: otium-api-7.vpnto.cc
@@ -50,7 +79,10 @@ proxies:
   uuid: 4cd1939b-fe50-441a-91de-b4b1d500e3a8
   ws-opts:
     path: /upload
-- name: '🇸🇪 Швеция #1 | 128ms | 45.9 Mbps'
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: TunService
+  name: '🇸🇪 Швеция #1 | 128ms | 45.9 Mbps'
   port: 8443
   reality-opts:
     public-key: tl7xSwczBM--oN16cxdLnAD8GMf8tA0f-FXE9ilCCjA
@@ -60,7 +92,9 @@ proxies:
   type: vless
   udp: true
   uuid: 8c03e161-77bf-6025-7240-3cdc180017c3
-- name: '🇱🇻 Латвия #1 | 129ms | 53.7 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇱🇻 Латвия #1 | 129ms | 53.7 Mbps'
   port: 11443
   reality-opts:
     public-key: v7mTeSeI2Wn2fz55BIikwcXvasry1oq_BC_bsf6OSSw
@@ -71,19 +105,22 @@ proxies:
   type: vless
   udp: true
   uuid: 9096a877-9676-4923-a4f9-e0e62bb3ccd2
-- name: '🇵🇱 Польша #1 | 135ms | 54.1 Mbps'
+- client-fingerprint: chrome
+  name: '🇵🇱 Польша #1 | 135ms | 54.1 Mbps'
   port: 443
   server: 185.138.90.170
   servername: pl1.efv.me
+  skip-cert-verify: true
   tls: true
   type: vless
   udp: true
   uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  ws-opts:
-    headers:
-      Host: pl1.efv.me
+  xhttp-opts:
+    host: pl1.efv.me
+    mode: stream-one
     path: /api/v2/upload/498aee2dc35eba90cf437ae8
-- name: 'RU-🇫🇮 Финляндия #2 | 137ms | 86.9 Mbps'
+- client-fingerprint: firefox
+  name: 'RU-🇫🇮 Финляндия #2 | 137ms | 86.9 Mbps'
   port: 444
   reality-opts:
     public-key: 0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M
@@ -94,9 +131,9 @@ proxies:
   type: vless
   udp: true
   uuid: a1e766a0-bc27-4d08-a462-98ac9e26db31
-  ws-opts:
-    headers:
-      Host: maps.yandex.ru
+  xhttp-opts:
+    host: maps.yandex.ru
+    mode: auto
     path: /grpc
 - cipher: aes-256-gcm
   name: '🇩🇪 Германия #2 | 137ms | 52.1 Mbps'
@@ -110,7 +147,9 @@ proxies:
   port: 443
   server: 18.130.235.50
   type: ss
-- name: '🇬🇧 Великобритания #1 | 139ms | 11.1 Mbps'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '🇬🇧 Великобритания #1 | 139ms | 11.1 Mbps'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -121,7 +160,9 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '🇬🇧 Великобритания #2 | 140ms | 57.5 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇬🇧 Великобритания #2 | 140ms | 57.5 Mbps'
   port: 443
   reality-opts:
     public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
@@ -137,7 +178,9 @@ proxies:
   port: 443
   server: 3.253.38.129
   type: ss
-- name: '🇬🇧 Великобритания #3 | 143ms | 60.2 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇬🇧 Великобритания #3 | 143ms | 60.2 Mbps'
   port: 443
   reality-opts:
     public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
@@ -153,7 +196,9 @@ proxies:
   port: 443
   server: 52.47.208.173
   type: ss
-- name: '🇵🇱 Польша #2 | 148ms | 56.2 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇵🇱 Польша #2 | 148ms | 56.2 Mbps'
   port: 443
   reality-opts:
     public-key: tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ
@@ -163,7 +208,9 @@ proxies:
   type: vless
   udp: true
   uuid: 16cabb49-682e-47da-b569-480be47dcb82
-- name: '🇪🇪 Эстония #2 | 148ms | 53.2 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇪🇪 Эстония #2 | 148ms | 53.2 Mbps'
   port: 443
   reality-opts:
     public-key: 7oPnia729NPAaYRQ8fLurBrprd9JM9hzg3QqTuhMrTk
@@ -174,7 +221,9 @@ proxies:
   type: vless
   udp: true
   uuid: 2b0dc17b-3558-433e-98b3-2782ef5bffec
-- name: '🇷🇸 Сербия #1 | 149ms | 55.8 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇷🇸 Сербия #1 | 149ms | 55.8 Mbps'
   port: 443
   reality-opts:
     public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
@@ -190,7 +239,9 @@ proxies:
   port: 443
   server: 52.210.202.126
   type: ss
-- name: '🇦🇹 Австрия #1 | 156ms | 50.0 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇦🇹 Австрия #1 | 156ms | 50.0 Mbps'
   port: 443
   reality-opts:
     public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
@@ -200,7 +251,9 @@ proxies:
   type: vless
   udp: true
   uuid: 16cabb49-682e-47da-b569-480be47dcb82
-- name: '🇸🇪 Швеция #2 | 162ms | 70.0 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇸🇪 Швеция #2 | 162ms | 70.0 Mbps'
   port: 443
   reality-opts:
     public-key: 2pXc5EmSoxiUO8k3NIOTDISlgFKeGErAKA_tjk4Vays
@@ -211,7 +264,10 @@ proxies:
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
-- name: '🇪🇪 Эстония #3 | 166ms | 28.6 Mbps'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: npam-ee-r2-d2acef55aa5b
+  name: '🇪🇪 Эстония #3 | 166ms | 28.6 Mbps'
   port: 443
   reality-opts:
     public-key: 0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI
@@ -222,15 +278,20 @@ proxies:
   type: vless
   udp: true
   uuid: 5fef2cf9-85b0-44fb-a8bb-511700b18b04
-- name: 'RU-🇳🇱 Нидерланды #3 | 177ms | 2.5 Mbps'
-  password: ''
+- alpn: h3
+  name: 'RU-🇳🇱 Нидерланды #3 | 177ms | 2.5 Mbps'
+  obfs: salamander
+  obfs-password: 9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f
+  password: lZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY
   port: 36109
   server: 84.38.185.57
   skip-cert-verify: true
   sn: nl3.lumacache.com
   type: hysteria2
   udp: true
-- name: 'RU-🇷🇺 Россия #1 | 180ms | 6.2 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 'RU-🇷🇺 Россия #1 | 180ms | 6.2 Mbps'
   port: 443
   reality-opts:
     public-key: HY_Bv92OxkBpuZPZKm1IFLvTA1xTWFs_fHWDH0a4GwI
@@ -241,7 +302,9 @@ proxies:
   type: vless
   udp: true
   uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
-- name: '🇵🇱 Польша #3 | 184ms | 2.3 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇵🇱 Польша #3 | 184ms | 2.3 Mbps'
   port: 443
   reality-opts:
     public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
@@ -251,7 +314,10 @@ proxies:
   type: vless
   udp: true
   uuid: 61e35d06-e0a2-4088-bc62-cd0433cc3ff1
-- name: '🇱🇹 Литва #1 | 189ms | 11.9 Mbps'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: b88445b32578
+  name: '🇱🇹 Литва #1 | 189ms | 11.9 Mbps'
   port: 443
   reality-opts:
     public-key: m0dXr7T_MNjMBgPJMP2U6va36AH2-1oKfsGrcCcqSiY
@@ -262,7 +328,8 @@ proxies:
   type: vless
   udp: true
   uuid: 9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0
-- name: '🇩🇪 Германия #7 | 197ms | 4.8 Mbps'
+- client-fingerprint: firefox
+  name: '🇩🇪 Германия #7 | 197ms | 4.8 Mbps'
   port: 443
   reality-opts:
     public-key: 55rqI4N1ZMLmJMriePcv_1D0fVDIJmvpXl5LSSqGrzE
@@ -273,9 +340,12 @@ proxies:
   type: vless
   udp: true
   uuid: 9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0
-  ws-opts:
+  xhttp-opts:
+    mode: auto
     path: /4840926c8948
-- name: '🇧🇷 Бразилия #1 | 198ms | 48.6 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇧🇷 Бразилия #1 | 198ms | 48.6 Mbps'
   port: 443
   reality-opts:
     public-key: RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE
@@ -292,7 +362,8 @@ proxies:
   port: 19999
   server: 178.93.212.153
   type: ss
-- name: '🇺🇸 США #1 | 217ms | 34.8 Mbps'
+- client-fingerprint: safari
+  name: '🇺🇸 США #1 | 217ms | 34.8 Mbps'
   port: 443
   reality-opts:
     public-key: HNG3LMuumgm0WC7-8cvvQseY0Iz-1jyQfY_S1RMEsw8
@@ -303,11 +374,12 @@ proxies:
   type: vless
   udp: true
   uuid: 525253ff-1c7d-4303-a11a-5de41ad00ae1
-  ws-opts:
-    headers:
-      Host: us1.waspguard.ru
+  xhttp-opts:
+    host: us1.waspguard.ru
+    mode: auto
     path: /api/geo/hjgkhjgkhjgk
-- name: '🇷🇺 Россия #2 | 219ms | 27.9 Mbps'
+- client-fingerprint: firefox
+  name: '🇷🇺 Россия #2 | 219ms | 27.9 Mbps'
   port: 443
   reality-opts:
     public-key: KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0
@@ -324,7 +396,9 @@ proxies:
   port: 19999
   server: 68.67.199.207
   type: ss
-- name: 'RU-🇺🇸 США #3 | 221ms | 8.4 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 'RU-🇺🇸 США #3 | 221ms | 8.4 Mbps'
   port: 443
   reality-opts:
     public-key: XFkuOX5kBiZNp95Zk0efJx2zt_otd0Ms4DRi6w1PGzg
@@ -383,7 +457,8 @@ proxies:
   port: 19999
   server: 45.43.206.9
   type: ss
-- name: '🇳🇱 Нидерланды #4 | 246ms | 20.2 Mbps'
+- client-fingerprint: firefox
+  name: '🇳🇱 Нидерланды #4 | 246ms | 20.2 Mbps'
   port: 443
   reality-opts:
     public-key: _Yogn9iLscVOFKxMSMQXyWWSXAt__arn8RY52hYsbTM
@@ -394,7 +469,8 @@ proxies:
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
-  ws-opts:
+  xhttp-opts:
+    mode: stream-one
     path: /assets/media/
 - cipher: aes-256-gcm
   name: '🇺🇸 США #12 | 249ms | 28.1 Mbps'
@@ -408,7 +484,8 @@ proxies:
   port: 19999
   server: 45.43.206.54
   type: ss
-- name: '🇰🇿 Казахстан #1 | 256ms | 39.0 Mbps'
+- client-fingerprint: chrome
+  name: '🇰🇿 Казахстан #1 | 256ms | 39.0 Mbps'
   port: 443
   reality-opts:
     public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
@@ -419,7 +496,8 @@ proxies:
   type: vless
   udp: true
   uuid: f3dbae6a-9128-45e7-8769-3357de5b99bc
-  ws-opts:
+  xhttp-opts:
+    mode: auto
     path: /api/v1/data
 - cipher: aes-256-gcm
   name: '🇺🇸 США #14 | 256ms | 26.2 Mbps'
@@ -433,7 +511,9 @@ proxies:
   port: 19999
   server: 45.43.206.117
   type: ss
-- name: '🇫🇷 Франция #1 | 264ms | 9.2 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇫🇷 Франция #1 | 264ms | 9.2 Mbps'
   port: 443
   reality-opts:
     public-key: 88YDL-YWYsNENowPfmGdCbeIXn4Zigz-hHEELKdo-nI
@@ -450,7 +530,9 @@ proxies:
   port: 19999
   server: 173.232.201.9
   type: ss
-- name: '🇺🇸 США #17 | 268ms | 7.0 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇺🇸 США #17 | 268ms | 7.0 Mbps'
   port: 443
   reality-opts:
     public-key: qAjR7LnP9JAGsnlKi--7icCmi5NbfLIeD3NrVN8guhs
@@ -467,7 +549,9 @@ proxies:
   port: 19999
   server: 172.252.128.18
   type: ss
-- name: '🇲🇽 MX #1 | 274ms | 27.7 Mbps'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '🇲🇽 MX #1 | 274ms | 27.7 Mbps'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -479,7 +563,9 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - name: '🇰🇷 Корея #1 | 275ms | 25.2 Mbps'
-  password: ''
+  obfs: salamander
+  obfs-password: C0DD7bgChaltqnh/T2az6ijM
+  password: C0DD7bgChaltqnh/T2az6ijM
   port: 443
   server: 193.122.106.29
   skip-cert-verify: true
@@ -492,7 +578,9 @@ proxies:
   port: 443
   server: 34.240.16.13
   type: ss
-- name: '🇯🇵 Япония #1 | 276ms | 6.1 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇯🇵 Япония #1 | 276ms | 6.1 Mbps'
   port: 443
   reality-opts:
     public-key: RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE
@@ -509,7 +597,9 @@ proxies:
   port: 19999
   server: 173.232.201.45
   type: ss
-- name: '🇲🇽 MX #2 | 280ms | 30.7 Mbps'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '🇲🇽 MX #2 | 280ms | 30.7 Mbps'
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -520,7 +610,8 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '🇩🇪 Германия #9 | 280ms | 3.3 Mbps'
+- client-fingerprint: firefox
+  name: '🇩🇪 Германия #9 | 280ms | 3.3 Mbps'
   port: 4443
   reality-opts:
     public-key: mu3bSZXX9Y1TjVQSpubaqI-oxPgITnNNzEc4AyKDA1Y
@@ -531,9 +622,12 @@ proxies:
   type: vless
   udp: true
   uuid: ea816165-8742-4a4c-93ff-ee41460d05eb
-  ws-opts:
+  xhttp-opts:
+    mode: auto
     path: /api/v3/telemetry/batch
-- name: '🇸🇪 Швеция #3 | 284ms | 41.6 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇸🇪 Швеция #3 | 284ms | 41.6 Mbps'
   port: 18566
   reality-opts:
     public-key: -jQqwD1wAJtNYceKiZxzf4z1VAfU26JuEuOvYho5RUA
@@ -544,7 +638,9 @@ proxies:
   type: vless
   udp: true
   uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-- name: '🇸🇬 Сингапур #1 | 295ms | 5.4 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇸🇬 Сингапур #1 | 295ms | 5.4 Mbps'
   port: 443
   reality-opts:
     public-key: uFDV2gwiXJLwiBiYdbZ6JDZJNbw7alxas-lk9ZUCwmA
@@ -556,14 +652,17 @@ proxies:
   udp: true
   uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
 - name: '🇦🇺 Австралия #1 | 297ms | 4.9 Mbps'
-  password: ''
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
+  password: b42d90fa667942aebc734d60
   port: 20000
   server: 159.13.55.48
   skip-cert-verify: true
   sn: hy2-au2.whuiy.xyz
   type: hysteria2
   udp: true
-- name: '🇦🇲 Армения #1 | 298ms | 39.0 Mbps'
+- client-fingerprint: firefox
+  name: '🇦🇲 Армения #1 | 298ms | 39.0 Mbps'
   port: 443
   reality-opts:
     public-key: 1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0
@@ -574,17 +673,20 @@ proxies:
   type: vless
   udp: true
   uuid: 14a642ce-b40e-4a35-aea9-55769af2b43a
-  ws-opts:
+  xhttp-opts:
+    mode: packet-up
     path: /api/v1/tiles
 - name: '🇯🇵 Япония #2 | 348ms | 4.0 Mbps'
-  password: ''
+  password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
   sn: bing.com%252525252cjp
   type: hysteria2
   udp: true
-- name: 'RU-🇬🇧 Великобритания #4 | 384ms | 16.0 Mbps'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 'RU-🇬🇧 Великобритания #4 | 384ms | 16.0 Mbps'
   port: 443
   reality-opts:
     public-key: w3hR6b7WmUzHZyCQ7Fj2y_6POq-sF_eJY6CLyRiN9zs
@@ -595,15 +697,23 @@ proxies:
   type: vless
   udp: true
   uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
-- name: 'RU-🇺🇸 США #20 | 403ms | 2.4 Mbps'
-  password: ''
+- alpn: h3
+  name: 'RU-🇺🇸 США #20 | 403ms | 2.4 Mbps'
+  obfs: salamander
+  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
+  password: eegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0
   port: 36117
   server: 84.38.185.57
   skip-cert-verify: true
   sn: us3.lumacache.com
   type: hysteria2
   udp: true
-- name: RU-.𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: RU-.𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]
   port: 443
   server: 153.79.180.173
   servername: entry20.hagrid-connected.com
@@ -611,7 +721,9 @@ proxies:
   type: vless
   udp: true
   uuid: 11cc4152-d5a2-2139-9d2a-9b97e5b1aedf
-- name: RU-🇺🇸 United States | [*CIDR]
+- client-fingerprint: android
+  flow: xtls-rprx-vision
+  name: RU-🇺🇸 United States | [*CIDR]
   port: 443
   reality-opts:
     public-key: xn7ePHGi2ElFcBWFLP8hyk_4-2olul4YecjjX4QbxAg
@@ -622,7 +734,7 @@ proxies:
   udp: true
   uuid: 0464cd00-392d-4c5e-8fbc-f11b28110892
 - name: RU-🇧🇬 Bulgaria [*CIDR]
-  password: ''
+  password: abca9fbd-7a55-40b6-a9d9-c9b0d1eca27d
   port: 54183
   server: 189.74.114.183
   skip-cert-verify: true
