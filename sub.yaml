@@ -743,7 +743,8 @@ proxies:
   ws-opts:
     path: /smf-usa-direct-20261211?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBA
 - client-fingerprint: firefox
-  name: RU-Польша 1 264ms 33.6 Mbps
+  dialer-proxy: RU-ENTRY
+  name: Польша 1 264ms 33.6 Mbps
   port: 443
   server: edge.amanservice.online
   servername: edge.amanservice.online
@@ -815,31 +816,18 @@ proxies:
     mode: packet-up
     path: /
 - client-fingerprint: chrome
-  name: RU-United States CIDR
-  port: 443
-  server: 37.233.80.106
-  servername: us.node.aleque-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  ws-opts:
-    headers:
-      Host: us.node.aleque-cdn.net
-    path: /entry/aleque/us
-- client-fingerprint: android
   flow: xtls-rprx-vision
-  name: RU-Anycast-IP CIDR VK
-  port: 9443
+  name: RU-Poland CIDR
+  port: 443
   reality-opts:
-    public-key: hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc
-    server-name: smotrim.ru
-    short-id: a72e90b4
-  server: 185.86.147.85
+    public-key: JFQU5zIlnsFdnl5aKqugm0rFy0ddM89GLrOh9VQ4Dhc
+    server-name: ru1.amanservice.online
+    short-id: d1d23c4137d41d81
+  server: 103.71.20.99
   tls: true
   type: vless
   udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: RU-Германия Каскад РКП
@@ -877,6 +865,20 @@ proxies:
   udp: true
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
 - client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
+  name: RU-Великобритания Каскад РКП
+  port: 443
+  reality-opts:
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    server-name: 3ac64dg.msk5.hopnode.icu
+    short-id: 36042356472229fd
+  server: 92.243.66.100
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- client-fingerprint: firefox
   name: RU-Россия РКП
   port: 443
   reality-opts:
@@ -901,32 +903,8 @@ proxies:
   udp: true
   uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
 - client-fingerprint: firefox
-  name: RU-Германия Каскад РКП_2
-  port: 8111
-  server: 94.103.90.148
-  servername: cascade-va304.axolab.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
-  ws-opts:
-    path: /pilot-ws
-- client-fingerprint: firefox
-  name: RU-Россия РКП_2
-  port: 8444
-  server: 193.111.204.15
-  servername: ru-370-ebky.tunel-to-russia.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
-  xhttp-opts:
-    host: ru-370-ebky.tunel-to-russia.site
-    mode: auto
-    path: /xh
-- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: RU-Россия РКП_3
+  name: RU-Россия РКП_2
   port: 443
   reality-opts:
     public-key: uXCJpaM8kiQqEk2iUmkjUX7zr9MH6LfZbhIIm4r-MEQ
@@ -937,22 +915,8 @@ proxies:
   type: vless
   udp: true
   uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
-- client-fingerprint: firefox
-  name: RU-Швеция Каскад РКП
-  port: 443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    server-name: cdn.study.golangwikito.cfd
-  server: 193.111.204.253
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    mode: packet-up
-    path: /
 - client-fingerprint: edge
-  name: RU-Швеция Каскад РКП_2
+  name: RU-Швеция Каскад РКП
   port: 8443
   reality-opts:
     public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
@@ -966,25 +930,52 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /
+- client-fingerprint: firefox
+  name: RU-Швеция Каскад РКП_2
+  port: 443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    server-name: cdn.study.golangwikito.cfd
+  server: 193.111.204.253
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+- client-fingerprint: firefox
+  name: RU-Франция Каскад РКП
+  port: 443
+  server: 82.117.87.103
+  servername: de9-ru.node.aleque-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: de9-ru.node.aleque-cdn.net
+    path: /entry/aleque/de9
+- client-fingerprint: firefox
+  name: RU-Россия РКП_3
+  port: 8444
+  server: 193.111.204.15
+  servername: ru-370-ebky.tunel-to-russia.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-370-ebky.tunel-to-russia.site
+    mode: auto
+    path: /xh
 - name: RU-Россия РКП_4
   port: 18060
   server: 45.86.75.155
   type: vless
   udp: true
   uuid: 2e5ac8ff-82c2-449d-8c1b-290a5d17c2ef
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: RU-Нидерланды Каскад РКП
-  port: 443
-  reality-opts:
-    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
-    server-name: nl01.oasisv.su
-    short-id: e632bdae512b4ccc
-  server: 147.45.221.69
-  tls: true
-  type: vless
-  udp: true
-  uuid: 313d5e18-7c14-4c53-a87a-a20b64899b74
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: RU-Латвия Каскад РКП
@@ -1011,7 +1002,20 @@ proxies:
   type: vless
   udp: true
   uuid: adc2758f-f0b1-4f3a-80b9-496b0ca89053
-- name: RU-Франция Каскад РКП
+- client-fingerprint: firefox
+  name: RU-Франция Каскад РКП_2
+  port: 443
+  server: 178.236.242.242
+  servername: nl7-ru.node.aleque-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: nl7-ru.node.aleque-cdn.net
+    path: /entry/aleque/nl7
+- name: RU-Франция Каскад РКП_3
   obfs: salamander
   obfs-password: -bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE
   password: 7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe
@@ -1021,29 +1025,48 @@ proxies:
   sn: metrics.prismix.cc
   type: hysteria2
   udp: true
-- name: RU-Швейцария Каскад РКП
-  obfs: salamander
-  obfs-password: -bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE
-  password: 7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe
-  port: 20010
-  server: 82.117.87.133
-  skip-cert-verify: true
-  sn: g.play2go.gay
-  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: RU-Россия Каскад РКП
+  port: 1270
+  server: 136.176.124.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: RU-Россия Каскад РКП_2
+  password: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
+  port: 19999
+  server: 136.176.124.9
+  type: ss
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: RU-Германия Каскад РКП_3
+  name: RU-Франция Каскад РКП_4
   port: 443
   reality-opts:
-    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
-    server-name: www.logitech.com
-    short-id: f78bf48629ccc913
-  server: 45.8.146.172
+    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
+    server-name: www.asus.com
+    short-id: 66b0cc1f14a27ff9
+  server: 45.8.147.155
   tls: true
   type: vless
   udp: true
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
+  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: RU-Швеция Каскад РКП_3
+  port: 443
+  reality-opts:
+    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
+    server-name: park-notes.online
+    short-id: 468c24cd9125cb78
+  server: 45.131.41.209
+  tls: true
+  type: vless
+  udp: true
+  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: RU-США Каскад РКП_2
@@ -1057,23 +1080,35 @@ proxies:
   type: vless
   udp: true
   uuid: bf6acab3-43b1-4bd2-b96f-3033076d3c67
-- client-fingerprint: firefox
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: RU-Германия Каскад РКП_4
+  name: RU-Нидерланды Каскад РКП
   port: 443
   reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    server-name: www.wildberries.ru
-    short-id: 843f1527bf032568
-  server: 157.22.192.233
+    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
+    server-name: absolute-disaster.org
+  server: 104.171.135.229
   tls: true
   type: vless
   udp: true
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
+  uuid: 06ec3898-f952-52a5-8547-51ae1e6f0a62
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: RU-Россия РКП_5
+  port: 443
+  reality-opts:
+    public-key: IuvAXlAWBpeXehmEk0P-FIGTctUhny2H3UilbWWfJC0
+    server-name: ads2.yandex-dev.online
+    short-id: 122218f4c1f172e4
+  server: 135.106.142.215
+  tls: true
+  type: vless
+  udp: true
+  uuid: df95a849-4321-468f-afa9-fc8e4b4f7d58
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: grpc-tunnel
-  name: RU-Германия Каскад РКП_5
+  name: RU-Германия Каскад РКП_2
   port: 9881
   reality-opts:
     public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
@@ -1084,6 +1119,127 @@ proxies:
   type: vless
   udp: true
   uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+- client-fingerprint: firefox
+  name: RU-Швеция Каскад РКП_4
+  port: 8443
+  reality-opts:
+    public-key: L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M
+    server-name: sso.illusion-id.ru
+    short-id: b10536b04c51294d
+  server: 185.147.26.219
+  tls: true
+  type: vless
+  udp: true
+  uuid: f9664d9d-cdea-5da9-b857-14e1575729a8
+  xhttp-opts:
+    mode: auto
+    path: /
+- client-fingerprint: firefox
+  name: RU-Польша Каскад РКП
+  port: 8443
+  reality-opts:
+    public-key: L44ElLSfe-KeR0VgNkBIscg3PpU4a3RMWDyrufazv3M
+    server-name: sso.illusion-id.ru
+    short-id: b10536b04c51294d
+  server: 185.147.26.218
+  tls: true
+  type: vless
+  udp: true
+  uuid: e14ada0a-75a3-561e-b714-2d53022f7bfa
+  xhttp-opts:
+    mode: auto
+    path: /
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: RU-Германия Каскад РКП_3
+  port: 443
+  reality-opts:
+    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
+    server-name: www.lenovo.com
+    short-id: 0c203e78519eb899
+  server: 212.109.218.189
+  tls: true
+  type: vless
+  udp: true
+  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: RU-Финляндия Каскад РКП
+  port: 15443
+  reality-opts:
+    public-key: A7jp09RzW0qdxfqH-lZmibA6WZRseImQ8tqwuRix2B4
+    server-name: 139.100.213.138
+    short-id: e2d87e9815c5a3cf
+  server: 185.50.203.188
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9e39b5f-d878-47d4-9068-5bee4ea42a07
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: RU-Германия Каскад РКП_4
+  port: 8443
+  reality-opts:
+    public-key: 6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY
+    server-name: wf8.sondore.com
+    short-id: 911debda80e7b51b
+  server: 212.41.10.242
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9e39b5f-d878-47d4-9068-5bee4ea42a07
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: RU-Германия Каскад РКП_5
+  port: 9443
+  reality-opts:
+    public-key: 6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY
+    server-name: wf9.sondore.com
+    short-id: 911debda80e7b51b
+  server: 188.246.224.152
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9ed2d26d-176f-4844-9ad0-22879080aff9
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: RU-Нидерланды Каскад РКП_2
+  port: 10443
+  reality-opts:
+    public-key: 6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY
+    server-name: wf10.sondore.com
+    short-id: 911debda80e7b51b
+  server: 212.41.10.242
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9e39b5f-d878-47d4-9068-5bee4ea42a07
+- client-fingerprint: firefox
+  name: RU-Румыния Каскад РКП
+  port: 443
+  server: 81.163.26.47
+  servername: ro.node.aleque-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: ro.node.aleque-cdn.net
+    path: /entry/aleque/ro
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: RU-Неизвестный РКП
+  port: 443
+  reality-opts:
+    public-key: yI-ZRn0p-xZumBjLI10LmzOGCKmDuakxuC1d1ZEOs1Y
+    server-name: tg.vopn.net
+    short-id: bcb91df001bcc257
+  server: 77.223.97.242
+  tls: true
+  type: vless
+  udp: true
+  uuid: 02759ab8-c5ff-4feb-99db-0bff7cf9b337
 - name: RU-185.186.143.190
   port: 9001
   server: 185.186.143.190
@@ -2548,50 +2704,65 @@ proxies:
   port: 3128
   server: 94.247.244.120
   type: socks5
-- name: RU-90.188.250.169
-  port: 1080
-  server: 90.188.250.169
-  type: socks5
-- name: RU-85.192.24.212
+- name: RU-194.67.111.16
   port: 80
-  server: 85.192.24.212
+  server: 194.67.111.16
   type: http
-- name: RU-89.237.32.161_2
+- name: RU-91.123.24.163
+  port: 2080
+  server: 91.123.24.163
+  type: socks5
+- name: RU-95.104.243.66
+  port: 1080
+  server: 95.104.243.66
+  type: socks5
+- name: RU-89.237.34.193_2
   port: 37647
-  server: 89.237.32.161
+  server: 89.237.34.193
   type: http
-- name: RU-89.237.33.65_2
-  port: 37647
-  server: 89.237.33.65
-  type: http
+- name: RU-93.100.133.197
+  port: 1080
+  server: 93.100.133.197
+  type: socks5
 proxy-groups:
 - name: RU-ENTRY
   proxies:
   - RU-Румыния 2 218ms 23.9 Mbps
   - RU-США 5 262ms 18.5 Mbps
-  - RU-Польша 1 264ms 33.6 Mbps
-  - RU-United States CIDR
-  - RU-Anycast-IP CIDR VK
+  - RU-Poland CIDR
   - RU-Германия Каскад РКП
   - RU-США Каскад РКП
   - RU-Нигерия Каскад РКП
+  - RU-Великобритания Каскад РКП
   - RU-Россия РКП
   - RU-Канада Каскад РКП
-  - RU-Германия Каскад РКП_2
   - RU-Россия РКП_2
-  - RU-Россия РКП_3
   - RU-Швеция Каскад РКП
   - RU-Швеция Каскад РКП_2
+  - RU-Франция Каскад РКП
+  - RU-Россия РКП_3
   - RU-Россия РКП_4
-  - RU-Нидерланды Каскад РКП
   - RU-Латвия Каскад РКП
   - RU-Эстония Каскад РКП
-  - RU-Франция Каскад РКП
-  - RU-Швейцария Каскад РКП
-  - RU-Германия Каскад РКП_3
+  - RU-Франция Каскад РКП_2
+  - RU-Франция Каскад РКП_3
+  - RU-Россия Каскад РКП
+  - RU-Россия Каскад РКП_2
+  - RU-Франция Каскад РКП_4
+  - RU-Швеция Каскад РКП_3
   - RU-США Каскад РКП_2
+  - RU-Нидерланды Каскад РКП
+  - RU-Россия РКП_5
+  - RU-Германия Каскад РКП_2
+  - RU-Швеция Каскад РКП_4
+  - RU-Польша Каскад РКП
+  - RU-Германия Каскад РКП_3
+  - RU-Финляндия Каскад РКП
   - RU-Германия Каскад РКП_4
   - RU-Германия Каскад РКП_5
+  - RU-Нидерланды Каскад РКП_2
+  - RU-Румыния Каскад РКП
+  - RU-Неизвестный РКП
   - RU-185.186.143.190
   - RU-79.137.192.114
   - RU-94.247.241.70
@@ -2958,408 +3129,14 @@ proxy-groups:
   - RU-89.188.242.243
   - RU-94.247.244.106
   - RU-94.247.244.120
-  - RU-90.188.250.169
-  - RU-85.192.24.212
-  - RU-89.237.32.161_2
-  - RU-89.237.33.65_2
+  - RU-194.67.111.16
+  - RU-91.123.24.163
+  - RU-95.104.243.66
+  - RU-89.237.34.193_2
+  - RU-93.100.133.197
   type: select
 - name: PROXY
   proxies:
-  - RU-Румыния 2 218ms 23.9 Mbps
-  - RU-США 5 262ms 18.5 Mbps
-  - RU-Польша 1 264ms 33.6 Mbps
-  - RU-United States CIDR
-  - RU-Anycast-IP CIDR VK
-  - RU-Германия Каскад РКП
-  - RU-США Каскад РКП
-  - RU-Нигерия Каскад РКП
-  - RU-Россия РКП
-  - RU-Канада Каскад РКП
-  - RU-Германия Каскад РКП_2
-  - RU-Россия РКП_2
-  - RU-Россия РКП_3
-  - RU-Швеция Каскад РКП
-  - RU-Швеция Каскад РКП_2
-  - RU-Россия РКП_4
-  - RU-Нидерланды Каскад РКП
-  - RU-Латвия Каскад РКП
-  - RU-Эстония Каскад РКП
-  - RU-Франция Каскад РКП
-  - RU-Швейцария Каскад РКП
-  - RU-Германия Каскад РКП_3
-  - RU-США Каскад РКП_2
-  - RU-Германия Каскад РКП_4
-  - RU-Германия Каскад РКП_5
-  - RU-185.186.143.190
-  - RU-79.137.192.114
-  - RU-94.247.241.70
-  - RU-91.202.185.69
-  - RU-37.110.147.13
-  - RU-185.224.11.59
-  - RU-95.66.138.21
-  - RU-62.118.37.106
-  - RU-194.28.212.61
-  - RU-92.124.154.154
-  - RU-89.237.35.10
-  - RU-37.18.73.60
-  - RU-89.148.196.156
-  - RU-87.249.245.96
-  - RU-46.180.156.142
-  - RU-185.103.134.36
-  - RU-178.206.231.147
-  - RU-109.68.189.22
-  - RU-176.241.196.52
-  - RU-62.183.30.20
-  - RU-109.106.196.250
-  - RU-213.79.5.192
-  - RU-94.228.240.23
-  - RU-91.230.154.221
-  - RU-178.57.105.238
-  - RU-78.29.50.65
-  - RU-83.237.210.138
-  - RU-217.17.112.98
-  - RU-89.151.134.157
-  - RU-37.193.125.68
-  - RU-213.210.67.186
-  - RU-89.237.32.66
-  - RU-94.73.239.124
-  - RU-89.175.174.213
-  - RU-194.61.234.161
-  - RU-45.10.53.62
-  - RU-85.175.232.22
-  - RU-195.68.145.5
-  - RU-80.82.55.71
-  - RU-5.167.171.79
-  - RU-178.57.106.43
-  - RU-94.247.241.70_2
-  - RU-46.29.116.3
-  - RU-45.8.88.156
-  - RU-91.203.242.66
-  - RU-45.87.140.155
-  - RU-80.82.40.129
-  - RU-91.103.212.92
-  - RU-5.128.175.30
-  - RU-89.237.34.17
-  - RU-77.232.163.139
-  - RU-31.41.227.175
-  - RU-89.237.33.129
-  - RU-185.136.185.120
-  - RU-185.30.43.65
-  - RU-81.177.6.63
-  - RU-185.103.134.4
-  - RU-86.110.194.159
-  - RU-85.237.62.189
-  - RU-212.41.0.183
-  - RU-95.84.178.39
-  - RU-81.211.116.10
-  - RU-46.147.153.227
-  - RU-176.208.93.34
-  - RU-185.17.134.5
-  - RU-176.119.246.23
-  - RU-82.148.19.201
-  - RU-89.237.33.225
-  - RU-82.116.60.184
-  - RU-80.82.54.243
-  - RU-109.167.225.91
-  - RU-212.44.134.166
-  - RU-194.87.244.192
-  - RU-85.30.215.48
-  - RU-89.237.32.193
-  - RU-89.237.33.225_2
-  - RU-89.237.34.174
-  - RU-88.87.79.18
-  - RU-62.217.179.251
-  - RU-109.237.1.74
-  - RU-93.177.126.101
-  - RU-89.237.32.129
-  - RU-89.237.35.10_2
-  - RU-88.204.22.105
-  - RU-178.217.99.33
-  - RU-217.198.9.120
-  - RU-91.218.244.153
-  - RU-31.28.4.192
-  - RU-78.24.221.106
-  - RU-82.148.13.136
-  - RU-91.233.169.23
-  - RU-178.253.55.228
-  - RU-31.10.83.158
-  - RU-194.190.98.110
-  - RU-188.191.165.159
-  - RU-31.131.248.48
-  - RU-178.140.3.161
-  - RU-81.23.179.41
-  - RU-62.213.13.54
-  - RU-176.106.241.50
-  - RU-82.149.217.54
-  - RU-93.171.157.249
-  - RU-89.237.32.129_2
-  - RU-109.194.34.246
-  - RU-212.46.242.185
-  - RU-79.164.29.51
-  - RU-89.237.33.113
-  - RU-185.78.113.230
-  - RU-176.118.232.12
-  - RU-217.14.192.183
-  - RU-5.254.178.160
-  - RU-77.242.107.111
-  - RU-109.197.55.234
-  - RU-212.41.0.183_2
-  - RU-92.124.222.138
-  - RU-85.30.222.99
-  - RU-185.9.73.44
-  - RU-89.237.35.129
-  - RU-81.3.182.222
-  - RU-185.26.168.17
-  - RU-95.78.118.172
-  - RU-94.232.62.170
-  - RU-92.101.193.58
-  - RU-95.105.0.57
-  - RU-178.57.101.60
-  - RU-194.9.233.171
-  - RU-79.134.4.192
-  - RU-213.87.10.138
-  - RU-145.255.12.232
-  - RU-90.188.56.158
-  - RU-212.46.230.3
-  - RU-95.170.96.7
-  - RU-82.146.49.200
-  - RU-90.150.21.88
-  - RU-95.83.152.62
-  - RU-176.215.246.216
-  - RU-46.175.122.206
-  - RU-85.175.219.236
-  - RU-130.193.73.7
-  - RU-87.76.1.80
-  - RU-5.8.204.148
-  - RU-213.27.29.153
-  - RU-78.25.68.130
-  - RU-77.232.155.2
-  - RU-31.43.194.184
-  - RU-94.233.44.154
-  - RU-46.46.44.175
-  - RU-5.140.110.96
-  - RU-78.111.149.103
-  - RU-89.250.148.158
-  - RU-213.21.53.119
-  - RU-37.128.252.5
-  - RU-188.128.86.74
-  - RU-213.248.39.166
-  - RU-88.84.204.217
-  - RU-89.237.34.185
-  - RU-89.237.36.193
-  - RU-89.237.34.17_2
-  - RU-194.186.5.83
-  - RU-94.141.178.82
-  - RU-91.151.195.138
-  - RU-81.211.26.237
-  - RU-89.109.241.183
-  - RU-85.30.219.207
-  - RU-85.143.71.188
-  - RU-185.21.141.238
-  - RU-90.151.107.14
-  - RU-89.237.33.1
-  - RU-83.221.12.137
-  - RU-62.220.49.233
-  - RU-77.108.100.166
-  - RU-94.230.127.180
-  - RU-62.148.143.229
-  - RU-93.91.112.247
-  - RU-91.240.122.28
-  - RU-5.23.104.251
-  - RU-85.143.71.188_2
-  - RU-83.69.80.63
-  - RU-77.50.183.34
-  - RU-82.196.69.34
-  - RU-89.237.34.174_2
-  - RU-83.220.46.106
-  - RU-89.237.33.126
-  - RU-94.19.74.39
-  - RU-89.237.35.145
-  - RU-85.30.230.146
-  - RU-89.237.34.193
-  - RU-92.255.190.64
-  - RU-95.31.181.126
-  - RU-80.248.53.90
-  - RU-77.91.108.85
-  - RU-83.237.213.34
-  - RU-176.119.168.162
-  - RU-188.233.187.89
-  - RU-83.172.43.66
-  - RU-83.237.92.106
-  - RU-91.185.49.22
-  - RU-91.197.79.59
-  - RU-85.172.81.216
-  - RU-95.83.154.186
-  - RU-84.42.102.18
-  - RU-95.142.42.93
-  - RU-91.215.189.234
-  - RU-31.132.151.158
-  - RU-188.113.171.120
-  - RU-80.87.193.111
-  - RU-95.46.105.163
-  - RU-89.237.32.161
-  - RU-94.253.95.241
-  - RU-178.212.135.132
-  - RU-178.176.118.74
-  - RU-89.237.33.1_2
-  - RU-85.237.39.139
-  - RU-212.220.113.31
-  - RU-89.237.33.193
-  - RU-188.113.182.218
-  - RU-89.237.34.190
-  - RU-80.234.104.229
-  - RU-185.173.179.184
-  - RU-212.103.118.77
-  - RU-92.39.69.134
-  - RU-83.237.214.70
-  - RU-109.124.73.231
-  - RU-176.110.140.181
-  - RU-95.31.52.151
-  - RU-134.19.149.8
-  - RU-178.234.14.86
-  - RU-93.89.191.158
-  - RU-91.236.238.103
-  - RU-195.9.192.50
-  - RU-188.17.153.86
-  - RU-37.194.229.37
-  - RU-109.235.188.171
-  - RU-91.191.228.126
-  - RU-188.235.21.247
-  - RU-79.175.41.237
-  - RU-89.188.124.8
-  - RU-89.237.34.190_2
-  - RU-89.175.174.210
-  - RU-217.119.19.170
-  - RU-176.197.114.86
-  - RU-95.188.76.160
-  - RU-80.246.16.2
-  - RU-89.208.34.183
-  - RU-95.189.109.115
-  - RU-31.148.13.96
-  - RU-89.237.36.129
-  - RU-84.254.198.175
-  - RU-91.224.77.229
-  - RU-78.109.137.53
-  - RU-95.105.7.249
-  - RU-85.192.62.252
-  - RU-89.237.33.129_2
-  - RU-109.252.226.30
-  - RU-89.237.32.65
-  - RU-46.188.2.42
-  - RU-89.237.32.66_2
-  - RU-31.172.133.253
-  - RU-178.72.89.106
-  - RU-178.205.98.80
-  - RU-37.193.218.66
-  - RU-81.23.182.162
-  - RU-95.64.183.46
-  - RU-94.19.45.97
-  - RU-89.237.33.193_2
-  - RU-195.91.129.101
-  - RU-89.145.145.34
-  - RU-80.246.16.184
-  - RU-89.237.34.185_2
-  - RU-185.216.18.138
-  - RU-95.131.10.134
-  - RU-89.237.32.193_2
-  - RU-85.30.215.48_2
-  - RU-195.46.172.190
-  - RU-185.167.120.183
-  - RU-91.122.216.160
-  - RU-80.252.137.246
-  - RU-89.222.132.31
-  - RU-80.246.16.160
-  - RU-46.8.104.176
-  - RU-89.237.32.33
-  - RU-46.8.48.143
-  - RU-95.84.138.220
-  - RU-81.211.12.53
-  - RU-188.75.3.66
-  - RU-95.64.176.90
-  - RU-84.253.122.42
-  - RU-91.234.183.79
-  - RU-212.115.59.74
-  - RU-87.117.2.201
-  - RU-83.237.11.138
-  - RU-80.72.21.44
-  - RU-83.237.82.146
-  - RU-83.237.52.226
-  - RU-188.134.95.74
-  - RU-94.19.13.170
-  - RU-89.237.36.129_2
-  - RU-193.19.190.59
-  - RU-94.41.126.107
-  - RU-89.175.193.86
-  - RU-46.242.19.30
-  - RU-188.113.174.12
-  - RU-83.174.229.42
-  - RU-82.162.57.129
-  - RU-176.215.179.44
-  - RU-31.163.202.186
-  - RU-89.237.33.113_2
-  - RU-80.246.16.24
-  - RU-31.129.147.102
-  - RU-80.246.16.3
-  - RU-46.172.5.198
-  - RU-89.175.174.212
-  - RU-176.215.179.44_2
-  - RU-89.237.32.33_2
-  - RU-95.163.20.1
-  - RU-185.167.120.182
-  - RU-195.190.107.62
-  - RU-89.237.36.193_2
-  - RU-89.237.32.177
-  - RU-194.87.232.240
-  - RU-89.237.33.65
-  - RU-89.250.148.154
-  - RU-91.243.98.96
-  - RU-89.109.241.153
-  - RU-92.43.166.54
-  - RU-81.23.187.118
-  - RU-37.110.1.165
-  - RU-78.110.158.176
-  - RU-46.172.125.101
-  - RU-91.122.216.160_2
-  - RU-89.151.133.216
-  - RU-79.111.13.155
-  - RU-188.187.190.7
-  - RU-217.113.119.222
-  - RU-78.107.58.51
-  - RU-77.232.155.2_2
-  - RU-81.17.146.38
-  - RU-5.17.10.172
-  - RU-194.87.104.62
-  - RU-78.110.155.229
-  - RU-93.89.191.158_2
-  - RU-178.207.11.148
-  - RU-194.87.151.179
-  - RU-77.95.201.16
-  - RU-92.39.129.50
-  - RU-188.226.89.87
-  - RU-91.197.77.118
-  - RU-85.30.219.207_2
-  - RU-213.87.10.138_2
-  - RU-91.206.92.212
-  - RU-89.237.32.177_2
-  - RU-185.234.229.132
-  - RU-185.153.92.1
-  - RU-46.148.234.53
-  - RU-217.28.220.182
-  - RU-185.144.60.130
-  - RU-147.45.138.183
-  - RU-92.241.108.185
-  - RU-185.180.230.161
-  - RU-195.190.110.28
-  - RU-178.250.159.127
-  - RU-62.76.233.195
-  - RU-176.120.178.139
-  - RU-89.188.242.243
-  - RU-94.247.244.106
-  - RU-94.247.244.120
-  - RU-90.188.250.169
-  - RU-85.192.24.212
-  - RU-89.237.32.161_2
-  - RU-89.237.33.65_2
   - US_11.6MBs
   - NL_11.4MBs
   - IT_12.1MBs
@@ -3426,6 +3203,7 @@ proxy-groups:
   - США 2 244ms 9.8 Mbps
   - США 3 247ms 9.6 Mbps
   - США 4 253ms 9.0 Mbps
+  - Польша 1 264ms 33.6 Mbps
   - Нидерланды 2 276ms 14.0 Mbps
   - Бразилия 1 341ms 5.8 Mbps
   - Великобритания 3 366ms 12.8 Mbps
