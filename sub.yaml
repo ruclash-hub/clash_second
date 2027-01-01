@@ -1,92 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: RU-Finland CIDR VK
-  port: 443
-  reality-opts:
-    public-key: _p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4
-    server-name: cur-hetz1.lunarcheck.com
-    short-id: abcd1234
-  server: 85.192.34.9
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1a1d0c59-47d3-45d8-8a25-f1d5db926019
-- client-fingerprint: edge
-  name: RU-The Netherlands CIDR
-  port: 443
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    server-name: 195.80.51.219
-    short-id: db04ce8bdb8900f1
-  server: 195.80.51.219
-  tls: true
-  type: vless
-  udp: true
-  uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
-- client-fingerprint: edge
-  name: RU-The Netherlands CIDR Beeline
-  port: 443
-  server: 66.90.91.164
-  servername: 2e6cdffc.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2e6cdffc-e2b1-4191-a90f-1dda25837913
-  xhttp-opts:
-    mode: auto
-    path: /
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: ''
-  name: RU-The Netherlands CIDR_2
-  port: 443
-  reality-opts:
-    public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
-    server-name: get.videostreamer.ru
-    short-id: cce3fa8e19a5df
-  server: 81.163.22.118
-  tls: true
-  type: vless
-  udp: true
-  uuid: aad8f18e-9ec8-42a7-8b9b-738b22ac9e18
-- client-fingerprint: chrome
-  name: RU-United States CIDR
-  port: 443
-  server: 37.233.80.106
-  servername: us.node.aleque-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  ws-opts:
-    headers:
-      Host: us.node.aleque-cdn.net
-    path: /entry/aleque/us
-- client-fingerprint: android
-  name: RU-United States CIDR_2
-  port: 443
-  server: 81.163.26.47
-  servername: ro.node.aleque-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  ws-opts:
-    path: /entry/aleque/ro
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: RU-Anycast-IP CIDR VK
-  port: 9443
-  reality-opts:
-    public-key: hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc
-    server-name: smotrim.ru
-    short-id: a72e90b4
-  server: 185.86.147.85
-  tls: true
-  type: vless
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
 - name: RU-Poland CIDR
   password: cba11bd8-5b5f-436b-a006-3df053b31a83
   port: 443
@@ -95,25 +7,22 @@ proxies:
   sn: arena-pl.lalibobi.online
   type: hysteria2
   udp: true
+- name: RU-Poland CIDR_2
+  password: cba11bd8-5b5f-436b-a006-3df053b31a83
+  port: 443
+  server: arena-pl.lalibobi.online
+  skip-cert-verify: true
+  sn: arena-pl.lalibobi.online
+  type: hysteria2
+  udp: true
 proxy-groups:
 - name: RU-ENTRY
   proxies:
-  - RU-Finland CIDR VK
-  - RU-The Netherlands CIDR
-  - RU-The Netherlands CIDR Beeline
-  - RU-The Netherlands CIDR_2
-  - RU-United States CIDR
-  - RU-United States CIDR_2
-  - RU-Anycast-IP CIDR VK
   - RU-Poland CIDR
-  type: select
-- name: PROXY
-  proxies: []
+  - RU-Poland CIDR_2
   type: select
 rules:
 - DOMAIN-SUFFIX,ru,DIRECT
 - DOMAIN-SUFFIX,рф,DIRECT
 - GEOIP,RU,DIRECT
 - PROCESS-NAME,qbittorrent.exe,DIRECT
-- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
-- MATCH,PROXY
